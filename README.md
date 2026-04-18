@@ -317,6 +317,8 @@ Thanks go to all these wonderful collaborations for their contribution towards t
 Contact person: Giacomo Frisoni, [giacomo.frisoni@unibo.it](mailto:giacomo.frisoni@unibo.it).
 This research work has been conducted within the Department of Computer Science and Engineering, University of Bologna, Italy.
 
+$expansion_content
+
 ## License
 
 The code is released under the [MIT License](LICENSE). It should not be used to promote or profit from violence, hate, and division, environmental destruction, abuse of human rights, or the destruction of people's physical and mental health.
